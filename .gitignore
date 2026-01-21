@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Model files
+*.pkl
+
+# Environment
+.env
+venv/
