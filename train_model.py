@@ -17,8 +17,7 @@ clf = RandomForestClassifier(n_estimators=100, random_state=42)
 # Train the classifier by fitting it to the training data
 clf.fit(X_train, y_train)
 
-
-# Save the trained model
+# Save the trained model to a file named 'iris_model.pkl' using joblib for efficient serialization
 joblib.dump(clf, "iris_model.pkl")
+print("Model saved as iris_model.pkl")  # Print a confirmation message
 
-print("Model trained and saved as iris_model.pkl")

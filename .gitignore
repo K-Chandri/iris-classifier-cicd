@@ -3,7 +3,7 @@ __pycache__/
 .pytest_cache/
 
 # Model files
-*.pkl
+#.pkl
 
 # Environment
 .env
